@@ -1,4 +1,4 @@
-# Pyhon_Practice
+# Python_Practice
 Python practice to build foundation
 
 # 🐍 Python Basic Projects & Logic Building
